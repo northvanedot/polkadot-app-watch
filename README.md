@@ -1,4 +1,4 @@
-# Polkadot app watch
+# Live Dot User Count
 
 **Live:** https://northvanedot.github.io/polkadot-app-watch/
 
@@ -21,6 +21,9 @@ failed read.
 ## Run it
 
 Open `index.html` in a browser, or serve the folder with any static server.
+
+`polkadot-app-deploy.config.mjs` is the manifest for deploying the page to the Polkadot app as
+`livedotusercount.dot`. `make-icon.mjs` draws `icon.png` with no dependencies.
 
 ## Not affiliated
 
